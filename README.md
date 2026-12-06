@@ -17,5 +17,4 @@ While building the pure C++ health and training dummy foundation, I ran into and
 Attached `UHealthComponent` to `ATrainingDummy` alongside a custom 3D dummy mesh, running damage and regeneration execution purely in C++ without Blueprint EventGraph nodes while exposing `GetHealthPercent` and `UPROPERTY` fields cleanly for UI and Data Asset-based tier configuration.
 
 CHECK THE OUTPUT RECORDING:
-
-https://github.com/LEGENDGOD1/PracticeDummy/raw/main/PracticeDummyDemo.mp4
+https://github.com/LEGENDGOD1/PracticeDummyHealth/blob/main/DemoDummy.mp4
