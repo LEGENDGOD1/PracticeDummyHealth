@@ -119,5 +119,20 @@ bool UHealthComponent::ApplyDamage(float Dmg)
 	}
 
 	CurrentHealth = FMath::Clamp(CurrentHealth - Dmg, 0.0f, MaxHealth);
+	GrantHpRegen(30.0f); // This starts regeneration for up to 30s (stops early when full)
 	return true;
+}
+
+void UHealthComponent::SetupHealth(float NewMaxHealth, float NewRegenRate)
+{
+	if (NewMaxHealth > 0.0f)
+	{
+		MaxHealth = NewMaxHealth;
+		CurrentHealth = MaxHealth;
+	}
+
+	if (NewRegenRate >= 0.0f)
+	{
+		RegenRate = NewRegenRate;
+	}
 }

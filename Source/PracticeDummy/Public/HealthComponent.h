@@ -28,6 +28,18 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Stats")
 	float GetHealthPercent() const;
 
+	UFUNCTION(BlueprintPure, Category = "Stats")
+	float GetCurrentHealth() const 
+	{ 
+		return CurrentHealth; 
+	}
+
+	UFUNCTION(BlueprintPure, Category = "Stats")
+	float GetMaxHealth() const 
+	{ 
+		return MaxHealth; 
+	}
+
 	UFUNCTION(BlueprintCallable, Category = "Stats")
 	bool ApplyDamage(float Dmg);
 
@@ -42,6 +54,14 @@ public:
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Stats")
 	EHealthStatusEffects CurrentStatusEffect = EHealthStatusEffects::None;
+
+	UFUNCTION(BlueprintCallable, Category = "Stats")
+	void SetupHealth(float NewMaxHealth, float NewRegenRate);
+
+	UFUNCTION(BlueprintPure, Category = "Stats") bool IsRegenerating() const
+	{
+		return bHpRegenerating;
+	}
 
 protected:
 	// Called when the game starts

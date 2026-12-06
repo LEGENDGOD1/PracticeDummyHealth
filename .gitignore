@@ -3,7 +3,6 @@ Build/
 DerivedDataCache/
 Intermediate/
 Saved/
-Content/
 .vs/
 .vscode/
 .idea/
@@ -12,3 +11,4 @@ Content/
 *.slnx
 *.suo
 *.VC.db
+*.mp4
