@@ -18,3 +18,4 @@ Attached `UHealthComponent` to `ATrainingDummy` alongside a custom 3D dummy mesh
 
 CHECK THE OUTPUT RECORDING:
 
+https://github.com/LEGENDGOD1/PracticeDummy/raw/main/PracticeDummyDemo.mp4
