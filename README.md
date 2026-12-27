@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/f6d1cf7b-764c-4a87-a084-7c10c2845c55
+
 # PracticeDummy (UE5 C++ Mini-Project)
 
 A small Unreal Engine 5 C++ project I built to practice making a data-driven training dummy with a floating health bar.
